@@ -223,6 +223,7 @@ export function Navbar() {
               href={link.href}
               aria-current={pathname === link.href ? "page" : undefined}
               onClick={() => setMenuOpen(false)}
+              aria-current={pathname === link.href ? "page" : undefined}
               className={`rounded-xl px-4 py-3 text-sm transition-colors hover:bg-background ${
                 pathname === link.href
                   ? "font-medium text-foreground"
